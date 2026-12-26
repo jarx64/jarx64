@@ -12,7 +12,7 @@ I enjoy working with .NET, Go, Node.js, and the Unity engine.
 * [Mail](mailto:jahangir64r@gmail.com)
 * [Facebook](https://fb.me/jarx64)
 
-## 📊 Beautiful lies and stats
+## 📊 Beautiful lies and stats:
 
 <p>
 <!--     <img src="./profile-summary-card-output/transparent/1-repos-per-language.svg" alt="language stats based on repos" /> -->
